@@ -1,0 +1,138 @@
+.my-tasks-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Left Section */
+.create-task-container {
+  background-color: #131213;
+  width: 40%;
+  padding: 32px;
+  color: #ffffff;
+}
+
+.create-task-heading {
+  color: #f3aa4e;
+  font-size: 24px;
+  margin-bottom: 32px;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.input-label {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.task-input {
+  padding: 10px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+}
+
+.tags-select {
+  padding: 10px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+}
+
+.add-task-button {
+  background-color: #f3aa4e;
+  color: #ffffff;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  width: 120px;
+}
+
+/* Right Section */
+.tasks-display-container {
+  background-color: #000000;
+  width: 60%;
+  padding: 32px;
+  color: #ffffff;
+}
+
+.tags-heading {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.tags-list {
+  list-style-type: none;
+  display: flex;
+  padding-left: 0;
+  margin-bottom: 32px;
+}
+
+.tag-item {
+  margin-right: 12px;
+}
+
+.tag-button {
+  background-color: transparent;
+  border: 1px solid #f3aa4e;
+  color: #f3aa4e;
+  padding: 6px 12px;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.active-tag {
+  background-color: #f3aa4e;
+  color: #ffffff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 15px;
+}
+
+/* Tasks */
+.tasks-heading {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.tasks-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.task-item {
+  background-color: #1a171d;
+  padding: 16px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.task-name {
+  font-size: 16px;
+}
+
+.task-tag {
+  background-color: #f3aa4e;
+  color: #ffffff;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+/* No Tasks */
+.no-tasks-view {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.no-tasks-text {
+  font-size: 18px;
+}
